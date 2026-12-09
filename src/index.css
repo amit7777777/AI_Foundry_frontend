@@ -1,0 +1,33 @@
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #192635;
+  background: #f3f6f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --ink: #192635;
+  --muted: #74818d;
+  --line: #e2e8ec;
+  --surface: #fff;
+  --blue: #28699e;
+  --blue-dark: #1f567f;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
